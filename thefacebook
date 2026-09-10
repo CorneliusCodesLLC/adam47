@@ -1,0 +1,372 @@
+<!-- Import 1960s Parish Bulletin Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400&family=Special+Elite&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+
+<style>
+  /* Base Wrapper & Scope Isolation */
+  .campaign-wrapper {
+    background-color: transparent;
+    padding: 40px 10px;
+    box-sizing: border-box;
+  }
+  
+  .campaign-wrapper *, .campaign-wrapper *:before, .campaign-wrapper *:after {
+    box-sizing: inherit;
+  }
+
+  /* The Paper Document - 60s Mimeograph Parish Bulletin Style */
+  .campaign-wrapper .bulletin-page {
+    max-width: 1000px; /* Bulletins were usually folded letter/legal paper, narrower than broadsheets */
+    margin: 0 auto;
+    background-color: #f2efe9; /* Cheap, slightly aged parish paper */
+    padding: 40px 60px;
+    font-family: 'Special Elite', 'Courier New', monospace; /* Typewriter body font */
+    color: #2b282e; /* Mimeograph faded black/very dark purple */
+    line-height: 1.6;
+    text-align: justify;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    border: 1px solid #d3cec4;
+    /* Simulate slight ink bleed from mimeograph */
+    text-shadow: 0.5px 0.5px 1px rgba(43, 40, 46, 0.15);
+  }
+
+  /* -------------------------------------------
+     MASTHEAD & HEADER
+     ------------------------------------------- */
+  .campaign-wrapper header {
+    margin-bottom: 25px;
+    border-bottom: 4px double #2b282e;
+    padding-bottom: 20px;
+  }
+
+  .campaign-wrapper .masthead {
+    font-family: 'UnifrakturMaguntia', 'Old English Text MT', serif; /* Traditional Polish Catholic lettering */
+    font-size: 4em !important;
+    text-align: center;
+    margin: 0 0 5px 0 !important;
+    font-weight: normal;
+    color: #1a181c;
+    line-height: 1.1 !important;
+  }
+
+  .campaign-wrapper .dateline {
+    display: flex;
+    justify-content: space-between;
+    text-transform: uppercase;
+    font-family: 'EB Garamond', serif;
+    font-size: 0.9em;
+    font-weight: bold;
+    padding: 8px 0;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+  }
+
+  .campaign-wrapper .headline {
+    font-family: 'EB Garamond', serif;
+    font-size: 2.2em !important;
+    text-align: center;
+    font-weight: 700;
+    margin: 25px 0 10px 0 !important;
+    line-height: 1.2 !important;
+    text-transform: uppercase;
+  }
+
+  .campaign-wrapper .sub-headline {
+    text-align: center;
+    font-family: 'EB Garamond', serif;
+    font-style: italic;
+    font-size: 1.25em;
+    margin-bottom: 20px !important;
+    color: #3a363f;
+  }
+
+  /* Drop Cap for the lead paragraph - Classic Missal Style */
+  .campaign-wrapper .lead-paragraph::first-letter {
+    font-family: 'UnifrakturMaguntia', serif;
+    font-size: 4em;
+    float: left;
+    line-height: 0.7;
+    margin-right: 12px;
+    margin-top: 8px;
+    font-weight: normal;
+  }
+
+  /* -------------------------------------------
+     SEARCH BAR (TYPEWRITER FILL-IN-THE-BLANK)
+     ------------------------------------------- */
+  .campaign-wrapper .search-container {
+    margin: 30px 0;
+    padding: 15px 0;
+    text-align: center;
+  }
+  
+  .campaign-wrapper .search-bar {
+    width: 80%;
+    max-width: 600px;
+    padding: 5px 10px;
+    font-family: 'Special Elite', monospace;
+    font-size: 1.1em;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px dashed #2b282e; /* Looks like a typewriter form line */
+    color: #2b282e;
+    outline: none;
+    text-align: center;
+    transition: border 0.3s ease;
+  }
+
+  .campaign-wrapper .search-bar:focus {
+    border-bottom: 2px solid #2b282e;
+  }
+  
+  .campaign-wrapper .search-bar::placeholder {
+    color: #6a6473;
+    opacity: 0.8;
+  }
+
+  /* -------------------------------------------
+     BULLETIN COLUMNS (THE DIRECTORY)
+     ------------------------------------------- */
+  .campaign-wrapper .bulletin-columns {
+    column-count: 2; /* 2 columns is standard for folded church bulletins */
+    column-gap: 50px;
+    column-rule: 1px solid #2b282e; 
+    margin-top: 30px;
+  }
+
+  .campaign-wrapper .candidate-article {
+    break-inside: avoid;
+    margin-bottom: 30px;
+    padding-bottom: 25px;
+    border-bottom: 3px double #2b282e; /* Double lines feel more liturgical/classic */
+  }
+
+  .campaign-wrapper .candidate-article:last-child {
+    border-bottom: none;
+  }
+
+  .campaign-wrapper .ward-tag {
+    font-family: 'EB Garamond', serif;
+    font-size: 1em;
+    text-transform: uppercase;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    color: #2b282e;
+  }
+
+  .campaign-wrapper .ward-tag::before,
+  .campaign-wrapper .ward-tag::after {
+    content: " ✠ "; /* Traditional cross ornamentation */
+    font-size: 0.8em;
+  }
+
+  .campaign-wrapper .candidate-name {
+    font-family: 'EB Garamond', serif;
+    font-size: 1.5em;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 0 0 10px 0;
+    line-height: 1.1;
+  }
+
+  .campaign-wrapper .candidate-meta {
+    font-size: 0.9em;
+    margin-bottom: 15px !important; 
+    line-height: 1.5;
+  }
+
+  /* -------------------------------------------
+     DUAL PHOTOS 
+     ------------------------------------------- */
+  .campaign-wrapper .photos-dual {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .campaign-wrapper .photo-col {
+    width: 100%;
+  }
+
+  .campaign-wrapper .photo-col img {
+    width: 100%;
+    aspect-ratio: 4/5;
+    object-fit: cover;
+    border: 3px solid #2b282e; /* Thicker, bolder border for mimeograph contrast */
+    padding: 4px;
+    background: #f2efe9;
+    /* Kept in color as requested in original comments */
+  }
+
+  .campaign-wrapper .photo-caption {
+    font-size: 0.85em;
+    font-family: 'EB Garamond', serif;
+    font-style: italic;
+    text-align: center;
+    margin-top: 5px;
+    color: #2b282e;
+    line-height: 1.2;
+  }
+
+  /* -------------------------------------------
+     RESPONSIVE DESIGN
+     ------------------------------------------- */
+  @media (max-width: 850px) {
+    .campaign-wrapper .bulletin-columns {
+      column-count: 1;
+      column-rule: none;
+    }
+    .campaign-wrapper .photos-dual {
+      flex-direction: row;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .campaign-wrapper .bulletin-page {
+      padding: 20px;
+    }
+    .campaign-wrapper .masthead {
+      font-size: 3em !important;
+    }
+    .campaign-wrapper .headline {
+      font-size: 1.8em !important;
+    }
+    .campaign-wrapper .dateline {
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      border-bottom: 1px solid #2b282e;
+      padding-bottom: 15px;
+    }
+  }
+</style>
+
+<div class="campaign-wrapper">
+  <main class="bulletin-page">
+    <header>
+      <h1 class="masthead">✠ The Cloak Room ✠</h1>
+      
+      <!-- Dateline styled like a parish location and liturgical date -->
+      <div class="dateline">
+        <span>St. Adalbert Environs, Pilsen</span>
+        <span>Thursday, Sept. 10, 2026</span>
+        <span>Parish Directory</span>
+      </div>
+    </header>
+    
+    <h2 class="headline">Municipal Candidate Directory</h2>
+    <p class="sub-headline">A transparent, verifiable identification record of local floor players.</p>
+
+    <section aria-labelledby="cloak-room-heading">
+      <p class="lead-paragraph">
+        Before the endless digital noise, the Washington cloak rooms maintained a literal "Facebook"—a physical ledger so representatives could identify the players on the floor. Printed below is the municipal equivalent. Two perspectives are provided for every candidate: the polished official record, and the unfiltered reality in the field.
+      </p>
+
+      <!-- Search Feature styled as a typewriter form -->
+      <div class="search-container">
+        <input type="text" id="wardSearch" class="search-bar" placeholder="Type name or ward number here..." aria-label="Search candidates">
+      </div>
+
+      <!-- 2-Column Folded Layout -->
+      <div class="bulletin-columns" id="directory-grid" aria-live="polite">
+        <!-- Candidate articles will be injected here via JavaScript -->
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const grid = document.getElementById('directory-grid');
+    const searchInput = document.getElementById('wardSearch');
+    let directoryHTML = '';
+
+    // =========================================================================
+    // DEV NOTE: DATA LOOP
+    // =========================================================================
+
+    for (let ward = 50; ward >= 1; ward--) {
+      if (ward === 47) {
+        
+        // =====================================================================
+        // TEMPLATE: POPULATED CANDIDATE 
+        // =====================================================================
+        directoryHTML += `
+          <article class="candidate-article" data-search="CORNELIUS ADAM WARD 47 47TH">
+            
+            <span class="ward-tag">Ward ${ward}</span>
+            <h3 class="candidate-name">Cornelius, Adam</h3>
+            
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Active Run<br>
+              <strong>CLASS:</strong> Auditor / CPA
+            </p>
+            
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Adam Cornelius">
+              
+              <div class="photo-col">
+                <img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Adam Cornelius" loading="lazy">
+                <div class="photo-caption">Fig 1. Official campaign portrait.</div>
+              </div>
+              
+              <div class="photo-col">
+                <img src="https://i.imgur.com/gZSqneF.jpeg" alt="Candid field snapshot of Adam Cornelius" loading="lazy">
+                <div class="photo-caption">Fig 2. Unfiltered field documentation.</div>
+              </div>
+
+            </div>
+          </article>
+        `;
+      } else {
+        // =====================================================================
+        // TEMPLATE: PENDING DISCLOSURE
+        // =====================================================================
+        directoryHTML += `
+          <article class="candidate-article" data-search="PENDING DISCLOSURE WARD ${ward} ${ward}TH">
+            <span class="ward-tag">Ward ${ward}</span>
+            <h3 class="candidate-name">Pending Disclosure</h3>
+            
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Unverified / File Pending<br>
+              <strong>CLASS:</strong> TBD
+            </p>
+            
+            <div class="photos-dual" role="group" aria-label="Photos pending for Ward ${ward}">
+              <div class="photo-col">
+                <img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy">
+                <div class="photo-caption">Fig 1. Record pending.</div>
+              </div>
+              <div class="photo-col">
+                <img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy">
+                <div class="photo-caption">Fig 2. Record pending.</div>
+              </div>
+            </div>
+          </article>
+        `;
+      }
+    }
+    
+    // Inject the generated HTML into the DOM
+    grid.innerHTML = directoryHTML;
+
+    // =========================================================================
+    // SEARCH / FILTER FUNCTIONALITY
+    // =========================================================================
+    const candidateCards = document.querySelectorAll('.candidate-article');
+    
+    searchInput.addEventListener('input', (e) => {
+      const searchTerm = e.target.value.toLowerCase().trim();
+      
+      candidateCards.forEach(card => {
+        const searchData = card.getAttribute('data-search').toLowerCase();
+        if (searchData.includes(searchTerm)) {
+          card.style.display = 'block'; 
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+</script>
