@@ -17,23 +17,20 @@
 
   /* The Paper Document - 60s Mimeograph Parish Bulletin Style */
   .campaign-wrapper .bulletin-page {
-    max-width: 1000px; /* Bulletins were usually folded letter/legal paper, narrower than broadsheets */
+    max-width: 1000px;
     margin: 0 auto;
-    background-color: #f2efe9; /* Cheap, slightly aged parish paper */
+    background-color: #f2efe9;
     padding: 40px 60px;
-    font-family: 'Special Elite', 'Courier New', monospace; /* Typewriter body font */
-    color: #2b282e; /* Mimeograph faded black/very dark purple */
+    font-family: 'Special Elite', 'Courier New', monospace;
+    color: #2b282e;
     line-height: 1.6;
     text-align: justify;
     box-shadow: 0 4px 20px rgba(0,0,0,0.2);
     border: 1px solid #d3cec4;
-    /* Simulate slight ink bleed from mimeograph */
     text-shadow: 0.5px 0.5px 1px rgba(43, 40, 46, 0.15);
   }
 
-  /* -------------------------------------------
-     MASTHEAD & HEADER
-     ------------------------------------------- */
+  /* MASTHEAD & HEADER */
   .campaign-wrapper header {
     margin-bottom: 25px;
     border-bottom: 4px double #2b282e;
@@ -41,7 +38,7 @@
   }
 
   .campaign-wrapper .masthead {
-    font-family: 'UnifrakturMaguntia', 'Old English Text MT', serif; /* Traditional Polish Catholic lettering */
+    font-family: 'UnifrakturMaguntia', 'Old English Text MT', serif;
     font-size: 4em !important;
     text-align: center;
     margin: 0 0 5px 0 !important;
@@ -81,7 +78,6 @@
     color: #3a363f;
   }
 
-  /* Drop Cap for the lead paragraph - Classic Missal Style */
   .campaign-wrapper .lead-paragraph::first-letter {
     font-family: 'UnifrakturMaguntia', serif;
     font-size: 4em;
@@ -92,9 +88,7 @@
     font-weight: normal;
   }
 
-  /* -------------------------------------------
-     SEARCH BAR (TYPEWRITER FILL-IN-THE-BLANK)
-     ------------------------------------------- */
+  /* SEARCH BAR */
   .campaign-wrapper .search-container {
     margin: 30px 0;
     padding: 15px 0;
@@ -109,7 +103,7 @@
     font-size: 1.1em;
     background-color: transparent;
     border: none;
-    border-bottom: 2px dashed #2b282e; /* Looks like a typewriter form line */
+    border-bottom: 2px dashed #2b282e;
     color: #2b282e;
     outline: none;
     text-align: center;
@@ -125,11 +119,9 @@
     opacity: 0.8;
   }
 
-  /* -------------------------------------------
-     BULLETIN COLUMNS (THE DIRECTORY)
-     ------------------------------------------- */
+  /* BULLETIN COLUMNS */
   .campaign-wrapper .bulletin-columns {
-    column-count: 2; /* 2 columns is standard for folded church bulletins */
+    column-count: 2;
     column-gap: 50px;
     column-rule: 1px solid #2b282e; 
     margin-top: 30px;
@@ -139,7 +131,7 @@
     break-inside: avoid;
     margin-bottom: 30px;
     padding-bottom: 25px;
-    border-bottom: 3px double #2b282e; /* Double lines feel more liturgical/classic */
+    border-bottom: 3px double #2b282e;
   }
 
   .campaign-wrapper .candidate-article:last-child {
@@ -158,7 +150,7 @@
 
   .campaign-wrapper .ward-tag::before,
   .campaign-wrapper .ward-tag::after {
-    content: " ✠ "; /* Traditional cross ornamentation */
+    content: " ✠ ";
     font-size: 0.8em;
   }
 
@@ -177,9 +169,7 @@
     line-height: 1.5;
   }
 
-  /* -------------------------------------------
-     DUAL PHOTOS 
-     ------------------------------------------- */
+  /* DUAL PHOTOS */
   .campaign-wrapper .photos-dual {
     display: flex;
     flex-direction: column;
@@ -194,10 +184,9 @@
     width: 100%;
     aspect-ratio: 4/5;
     object-fit: cover;
-    border: 3px solid #2b282e; /* Thicker, bolder border for mimeograph contrast */
+    border: 3px solid #2b282e;
     padding: 4px;
     background: #f2efe9;
-    /* Kept in color as requested in original comments */
   }
 
   .campaign-wrapper .photo-caption {
@@ -210,9 +199,7 @@
     line-height: 1.2;
   }
 
-  /* -------------------------------------------
-     RESPONSIVE DESIGN
-     ------------------------------------------- */
+  /* RESPONSIVE DESIGN */
   @media (max-width: 850px) {
     .campaign-wrapper .bulletin-columns {
       column-count: 1;
@@ -247,8 +234,6 @@
   <main class="bulletin-page">
     <header>
       <h1 class="masthead">✠ The Cloak Room ✠</h1>
-      
-      <!-- Dateline styled like a parish location and liturgical date -->
       <div class="dateline">
         <span>St. Adalbert Environs, Pilsen</span>
         <span>Thursday, Sept. 10, 2026</span>
@@ -264,96 +249,771 @@
         Before the endless digital noise, the Washington cloak rooms maintained a literal "Facebook"—a physical ledger so representatives could identify the players on the floor. Printed below is the municipal equivalent. Two perspectives are provided for every candidate: the polished official record, and the unfiltered reality in the field.
       </p>
 
-      <!-- Search Feature styled as a typewriter form -->
       <div class="search-container">
         <input type="text" id="wardSearch" class="search-bar" placeholder="Type name or ward number here..." aria-label="Search candidates">
       </div>
 
-      <!-- 2-Column Folded Layout -->
       <div class="bulletin-columns" id="directory-grid" aria-live="polite">
-        <!-- Candidate articles will be injected here via JavaScript -->
+
+        <!-- 50th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 50 50TH">
+          <span class="ward-tag">Ward 50</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 50">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 49th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 49 49TH">
+          <span class="ward-tag">Ward 49</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 49">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 48th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 48 48TH">
+          <span class="ward-tag">Ward 48</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 48">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 47th ward -->
+        <article class="candidate-article" data-search="CORNELIUS ADAM WARD 47 47TH">
+          <span class="ward-tag">Ward 47</span>
+          <h3 class="candidate-name">Cornelius, Adam</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Active Run<br>
+            <strong>CLASS:</strong> Auditor / CPA<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos of candidate Adam Cornelius">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Adam Cornelius" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+            <div class="photo-col"><img src="https://i.imgur.com/gZSqneF.jpeg" alt="Candid field snapshot of Adam Cornelius" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+          </div>
+        </article>
+
+        <!-- 46th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 46 46TH">
+          <span class="ward-tag">Ward 46</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 46">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 45th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 45 45TH">
+          <span class="ward-tag">Ward 45</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 45">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 44th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 44 44TH">
+          <span class="ward-tag">Ward 44</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 44">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 43rd ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 43 43RD">
+          <span class="ward-tag">Ward 43</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 43">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 42nd ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 42 42ND">
+          <span class="ward-tag">Ward 42</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 42">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 41st ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 41 41ST">
+          <span class="ward-tag">Ward 41</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 41">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 40th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 40 40TH">
+          <span class="ward-tag">Ward 40</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 40">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 39th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 39 39TH">
+          <span class="ward-tag">Ward 39</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 39">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 38th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 38 38TH">
+          <span class="ward-tag">Ward 38</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 38">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 37th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 37 37TH">
+          <span class="ward-tag">Ward 37</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 37">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 36th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 36 36TH">
+          <span class="ward-tag">Ward 36</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 36">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 35th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 35 35TH">
+          <span class="ward-tag">Ward 35</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 35">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 34th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 34 34TH">
+          <span class="ward-tag">Ward 34</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 34">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 33rd ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 33 33RD">
+          <span class="ward-tag">Ward 33</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 33">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 32nd ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 32 32ND">
+          <span class="ward-tag">Ward 32</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 32">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 31st ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 31 31ST">
+          <span class="ward-tag">Ward 31</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 31">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 30th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 30 30TH">
+          <span class="ward-tag">Ward 30</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 30">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 29th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 29 29TH">
+          <span class="ward-tag">Ward 29</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 29">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 28th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 28 28TH">
+          <span class="ward-tag">Ward 28</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 28">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 27th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 27 27TH">
+          <span class="ward-tag">Ward 27</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 27">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 26th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 26 26TH">
+          <span class="ward-tag">Ward 26</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 26">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 25th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 25 25TH">
+          <span class="ward-tag">Ward 25</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 25">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 24th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 24 24TH">
+          <span class="ward-tag">Ward 24</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 24">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 23rd ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 23 23RD">
+          <span class="ward-tag">Ward 23</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 23">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 22nd ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 22 22ND">
+          <span class="ward-tag">Ward 22</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 22">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 21st ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 21 21ST">
+          <span class="ward-tag">Ward 21</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 21">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 20th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 20 20TH">
+          <span class="ward-tag">Ward 20</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 20">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 19th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 19 19TH">
+          <span class="ward-tag">Ward 19</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 19">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 18th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 18 18TH">
+          <span class="ward-tag">Ward 18</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 18">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 17th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 17 17TH">
+          <span class="ward-tag">Ward 17</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 17">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 16th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 16 16TH">
+          <span class="ward-tag">Ward 16</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 16">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 15th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 15 15TH">
+          <span class="ward-tag">Ward 15</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 15">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 14th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 14 14TH">
+          <span class="ward-tag">Ward 14</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 14">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 13th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 13 13TH">
+          <span class="ward-tag">Ward 13</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 13">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 12th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 12 12TH">
+          <span class="ward-tag">Ward 12</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 12">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 11th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 11 11TH">
+          <span class="ward-tag">Ward 11</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 11">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 10th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 10 10TH">
+          <span class="ward-tag">Ward 10</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 10">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 9th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 9 9TH">
+          <span class="ward-tag">Ward 9</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 9">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 8th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 8 8TH">
+          <span class="ward-tag">Ward 8</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 8">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 7th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 7 7TH">
+          <span class="ward-tag">Ward 7</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 7">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 6th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 6 6TH">
+          <span class="ward-tag">Ward 6</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 6">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 5th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 5 5TH">
+          <span class="ward-tag">Ward 5</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 5">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 4th ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 4 4TH">
+          <span class="ward-tag">Ward 4</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 4">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 3rd ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 3 3RD">
+          <span class="ward-tag">Ward 3</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 3">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 2nd ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 2 2ND">
+          <span class="ward-tag">Ward 2</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 2">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
+        <!-- 1st ward -->
+        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 1 1ST">
+          <span class="ward-tag">Ward 1</span>
+          <h3 class="candidate-name">Pending Disclosure</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> Unverified / File Pending<br>
+            <strong>CLASS:</strong> TBD<br>
+            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 1">
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
+            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+          </div>
+        </article>
+
       </div>
     </section>
   </main>
 </div>
 
 <script>
+  // The HTML is now completely static, so the JS only needs to handle the live search feature!
   document.addEventListener('DOMContentLoaded', () => {
-    const grid = document.getElementById('directory-grid');
     const searchInput = document.getElementById('wardSearch');
-    let directoryHTML = '';
-
-    // =========================================================================
-    // DEV NOTE: DATA LOOP
-    // =========================================================================
-
-    for (let ward = 50; ward >= 1; ward--) {
-      if (ward === 47) {
-        
-        // =====================================================================
-        // TEMPLATE: POPULATED CANDIDATE 
-        // =====================================================================
-        directoryHTML += `
-          <article class="candidate-article" data-search="CORNELIUS ADAM WARD 47 47TH">
-            
-            <span class="ward-tag">Ward ${ward}</span>
-            <h3 class="candidate-name">Cornelius, Adam</h3>
-            
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Active Run<br>
-              <strong>CLASS:</strong> Auditor / CPA
-            </p>
-            
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Adam Cornelius">
-              
-              <div class="photo-col">
-                <img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Adam Cornelius" loading="lazy">
-                <div class="photo-caption">Fig 1. Official campaign portrait.</div>
-              </div>
-              
-              <div class="photo-col">
-                <img src="https://i.imgur.com/gZSqneF.jpeg" alt="Candid field snapshot of Adam Cornelius" loading="lazy">
-                <div class="photo-caption">Fig 2. Unfiltered field documentation.</div>
-              </div>
-
-            </div>
-          </article>
-        `;
-      } else {
-        // =====================================================================
-        // TEMPLATE: PENDING DISCLOSURE
-        // =====================================================================
-        directoryHTML += `
-          <article class="candidate-article" data-search="PENDING DISCLOSURE WARD ${ward} ${ward}TH">
-            <span class="ward-tag">Ward ${ward}</span>
-            <h3 class="candidate-name">Pending Disclosure</h3>
-            
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Unverified / File Pending<br>
-              <strong>CLASS:</strong> TBD
-            </p>
-            
-            <div class="photos-dual" role="group" aria-label="Photos pending for Ward ${ward}">
-              <div class="photo-col">
-                <img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy">
-                <div class="photo-caption">Fig 1. Record pending.</div>
-              </div>
-              <div class="photo-col">
-                <img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy">
-                <div class="photo-caption">Fig 2. Record pending.</div>
-              </div>
-            </div>
-          </article>
-        `;
-      }
-    }
-    
-    // Inject the generated HTML into the DOM
-    grid.innerHTML = directoryHTML;
-
-    // =========================================================================
-    // SEARCH / FILTER FUNCTIONALITY
-    // =========================================================================
     const candidateCards = document.querySelectorAll('.candidate-article');
     
     searchInput.addEventListener('input', (e) => {
