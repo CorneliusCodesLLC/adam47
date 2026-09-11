@@ -303,13 +303,13 @@
         <article class="ward-block" data-search="SILVERSTEIN DEBRA WARD 50 50TH">
           <div class="ward-tag">Ward 50</div>
           <div class="candidate-slot">
-            <h3 class="candidate-name">Silverstein, Debra</h3>
+            <h3 class="candidate-name"><a href="https://debrafor50.com/" target="_blank">Silverstein, Debra</a></h3>
             <p class="candidate-meta">
               <strong>STATUS:</strong> Incumbent<br>
               <strong>CLASS:</strong> Alderman
             </p>
             <div class="photos-dual" role="group" aria-label="Photos of candidate Debra Silverstein">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Debra Silverstein" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFBo9zkeJbTpdYOz5-GLOvcI8HnCDBVCBYWZNtGrzUz8oPPE6h-es_lTo&s=10" alt="Official portrait of Debra Silverstein" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
               <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Debra Silverstein" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
             </div>
           </div>
@@ -326,14 +326,14 @@
         <article class="ward-block" data-search="HADDEN MARIA WARD 49 49TH">
           <div class="ward-tag">Ward 49</div>
           <div class="candidate-slot">
-            <h3 class="candidate-name">Hadden, Maria</h3>
+            <h3 class="candidate-name"><a href="https://www.mariafor49.org/" target="_blank">Hadden, Maria</a></h3>
             <p class="candidate-meta">
               <strong>STATUS:</strong> Incumbent<br>
               <strong>CLASS:</strong> Alderman
             </p>
             <div class="photos-dual" role="group" aria-label="Photos of candidate Maria Hadden">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Maria Hadden" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Maria Hadden" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+              <div class="photo-col"><img src="http://assets.nationbuilder.com/thedailyline/pages/15297/attachments/original/1675634995/hadden.maria.headshot.png" alt="Official portrait of Maria Hadden" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://static.wixstatic.com/media/2f2d34_b2e2f123a3f7465f8577f343d238978d~mv2.jpg/v1/crop/x_0,y_172,w_3648,h_3881/fill/w_720,h_771,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2Y1A1029.jpg" alt="Candid field snapshot of Maria Hadden" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
             </div>
           </div>
           <div class="vs-divider">~ vs ~</div>
@@ -893,13 +893,13 @@
         <article class="ward-block" data-search="SIGCHO-LOPEZ BYRON WARD 25 25TH">
           <div class="ward-tag">Ward 25</div>
           <div class="candidate-slot">
-            <h3 class="candidate-name">Sigcho-Lopez, Byron</h3>
+            <h3 class="candidate-name"><a href="https://25thward.org/meet-the-alderman/" target="_blank">Sigcho-Lopez, Byron</a></h3>
             <p class="candidate-meta">
               <strong>STATUS:</strong> Incumbent<br>
               <strong>CLASS:</strong> Alderman
             </p>
             <div class="photos-dual" role="group" aria-label="Photos of candidate Byron Sigcho-Lopez">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Byron Sigcho-Lopez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://www.cookcountydems.com/wp-content/uploads/2020/08/slopez.jpg" alt="Official portrait of Byron Sigcho-Lopez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
               <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Byron Sigcho-Lopez" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
             </div>
           </div>
@@ -1419,24 +1419,29 @@
         </article>
 
         <!-- 2nd ward -->
-        <article class="ward-block" data-search="HOPKINS BRIAN WARD 2 2ND">
+        <article class="ward-block" data-search="HOPKINS BRIAN OMONIYI-SHOYOOLA RICHARD WARD 2 2ND">
           <div class="ward-tag">Ward 2</div>
           <div class="candidate-slot">
-            <h3 class="candidate-name">Hopkins, Brian</h3>
+            <h3 class="candidate-name"><a href="https://www.hopkinsforchicago.com/" target="_blank">Hopkins, Brian</a></h3>
             <p class="candidate-meta">
               <strong>STATUS:</strong> Incumbent<br>
               <strong>CLASS:</strong> Alderman
             </p>
             <div class="photos-dual" role="group" aria-label="Photos of candidate Brian Hopkins">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Brian Hopkins" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Brian Hopkins" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+              <div class="photo-col"><img src="https://assets.nationbuilder.com/thedailyline/pages/15490/attachments/original/1675634110/hopkins.brian.headshot.png?1675634110" alt="Official portrait of Brian Hopkins" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://m.media-amazon.com/images/M/MV5BY2MzYzQyY2UtZmM5NS00N2JjLTgzNzItMjIxNjI1MjEzM2I5XkEyXkFqcGc@._V1_.jpg" alt="Candid field snapshot of Brian Hopkins" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
             </div>
           </div>
           <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
+          <div class="candidate-slot">
+            <h3 class="candidate-name"><a href="https://www.richard4ward2.com/" target="_blank">Omoniyi-Shoyoola, Richard</a></h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Active Run<br>
+              <strong>CLASS:</strong> Challenger
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Richard Omoniyi-Shoyoola">
+              <div class="photo-col"><img src="https://i.postimg.cc/4d2Q2YkG/richard.png" alt="Official portrait of Richard Omoniyi-Shoyoola" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Richard Omoniyi-Shoyoola" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
             </div>
           </div>
         </article>
@@ -1445,14 +1450,14 @@
         <article class="ward-block" data-search="LA SPATA DANIEL WARD 1 1ST">
           <div class="ward-tag">Ward 1</div>
           <div class="candidate-slot">
-            <h3 class="candidate-name">La Spata, Daniel</h3>
+            <h3 class="candidate-name"><a href="https://www.daniellaspata.com/" target="_blank">La Spata, Daniel</a></h3>
             <p class="candidate-meta">
               <strong>STATUS:</strong> Incumbent<br>
               <strong>CLASS:</strong> Alderman
             </p>
             <div class="photos-dual" role="group" aria-label="Photos of candidate Daniel La Spata">
               <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Daniel La Spata" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Daniel La Spata" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+              <div class="photo-col"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Daniel_LaSpata_at_Cumulative_Impacts_Ordinance_Rally_Cropped.jpg/250px-Daniel_LaSpata_at_Cumulative_Impacts_Ordinance_Rally_Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="Candid field snapshot of Daniel La Spata" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
             </div>
           </div>
           <div class="vs-divider">~ vs ~</div>
