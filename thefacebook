@@ -119,7 +119,7 @@
     opacity: 0.8;
   }
 
-  /* BULLETIN COLUMNS */
+  /* BULLETIN COLUMNS & NEW WARD BLOCKS */
   .campaign-wrapper .bulletin-columns {
     column-count: 2;
     column-gap: 50px;
@@ -127,31 +127,38 @@
     margin-top: 30px;
   }
 
-  .campaign-wrapper .candidate-article {
+  .campaign-wrapper .ward-block {
     break-inside: avoid;
-    margin-bottom: 30px;
+    margin-bottom: 35px;
     padding-bottom: 25px;
     border-bottom: 3px double #2b282e;
   }
 
-  .campaign-wrapper .candidate-article:last-child {
+  .campaign-wrapper .ward-block:last-child {
     border-bottom: none;
   }
 
   .campaign-wrapper .ward-tag {
     font-family: 'EB Garamond', serif;
-    font-size: 1em;
+    font-size: 1.4em;
     text-transform: uppercase;
     font-weight: bold;
     display: block;
-    margin-bottom: 5px;
+    text-align: center;
+    margin-bottom: 20px;
     color: #2b282e;
+    border-bottom: 1px dashed #2b282e;
+    padding-bottom: 5px;
   }
 
   .campaign-wrapper .ward-tag::before,
   .campaign-wrapper .ward-tag::after {
     content: " ✠ ";
     font-size: 0.8em;
+  }
+
+  .campaign-wrapper .candidate-slot {
+    margin-bottom: 15px;
   }
 
   .campaign-wrapper .candidate-name {
@@ -162,11 +169,48 @@
     margin: 0 0 10px 0;
     line-height: 1.1;
   }
+  
+  /* Link Styles inside Candidate Name */
+  .campaign-wrapper .candidate-name a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px dotted #2b282e;
+    transition: opacity 0.2s;
+  }
+  
+  .campaign-wrapper .candidate-name a:hover {
+    opacity: 0.7;
+  }
 
   .campaign-wrapper .candidate-meta {
     font-size: 0.9em;
     margin-bottom: 15px !important; 
     line-height: 1.5;
+  }
+
+  .campaign-wrapper .vs-divider {
+    text-align: center;
+    font-family: 'UnifrakturMaguntia', serif;
+    font-size: 1.5em;
+    margin: 20px 0;
+    color: #2b282e;
+  }
+
+  /* GATHERING SIGNATURES NOTICE */
+  .campaign-wrapper .gathering-notice {
+    border: 2px dashed #2b282e;
+    padding: 20px 15px;
+    text-align: center;
+    background-color: transparent;
+    font-family: 'Special Elite', monospace;
+    font-size: 0.95em;
+    color: #2b282e;
+    opacity: 0.85;
+  }
+
+  .campaign-wrapper .challenger-empty .candidate-name {
+    color: #4a4552;
+    font-style: italic;
   }
 
   /* DUAL PHOTOS */
@@ -256,752 +300,1167 @@
       <div class="bulletin-columns" id="directory-grid" aria-live="polite">
 
         <!-- 50th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 50 50TH">
-          <span class="ward-tag">Ward 50</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 50">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="SILVERSTEIN DEBRA WARD 50 50TH">
+          <div class="ward-tag">Ward 50</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Silverstein, Debra</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Debra Silverstein">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Debra Silverstein" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Debra Silverstein" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 49th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 49 49TH">
-          <span class="ward-tag">Ward 49</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 49">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="HADDEN MARIA WARD 49 49TH">
+          <div class="ward-tag">Ward 49</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Hadden, Maria</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Maria Hadden">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Maria Hadden" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Maria Hadden" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 48th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 48 48TH">
-          <span class="ward-tag">Ward 48</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 48">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="MANAA-HOPPENWORTH LENI WARD 48 48TH">
+          <div class="ward-tag">Ward 48</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Manaa-Hoppenworth, Leni</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Leni Manaa-Hoppenworth">
+              <div class="photo-col"><img src="https://voteleni.com/assets/images/image06.jpg?v=6ad344fd" alt="Official portrait of Leni Manaa-Hoppenworth" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Leni Manaa-Hoppenworth" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 47th ward -->
-        <article class="candidate-article" data-search="CORNELIUS ADAM WARD 47 47TH">
-          <span class="ward-tag">Ward 47</span>
-          <h3 class="candidate-name">Cornelius, Adam</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Active Run<br>
-            <strong>CLASS:</strong> Auditor / CPA<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos of candidate Adam Cornelius">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Adam Cornelius" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-            <div class="photo-col"><img src="https://i.imgur.com/gZSqneF.jpeg" alt="Candid field snapshot of Adam Cornelius" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+        <article class="ward-block" data-search="MARTIN MATT CORNELIUS ADAM WARD 47 47TH">
+          <div class="ward-tag">Ward 47</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Martin, Matt</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Matt Martin">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Matt Martin" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Matt Martin" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Cornelius, Adam</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Active Run<br>
+              <strong>CLASS:</strong> Auditor / CPA
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Adam Cornelius">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Adam Cornelius" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://i.imgur.com/gZSqneF.jpeg" alt="Candid field snapshot of Adam Cornelius" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
           </div>
         </article>
 
         <!-- 46th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 46 46TH">
-          <span class="ward-tag">Ward 46</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 46">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="CLAY ANGELA WARD 46 46TH">
+          <div class="ward-tag">Ward 46</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Clay, Angela</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Angela Clay">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Angela Clay" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Angela Clay" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 45th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 45 45TH">
-          <span class="ward-tag">Ward 45</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 45">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="GARDINER JIM WARD 45 45TH">
+          <div class="ward-tag">Ward 45</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Gardiner, Jim</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Jim Gardiner">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Jim Gardiner" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Jim Gardiner" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 44th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 44 44TH">
-          <span class="ward-tag">Ward 44</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 44">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="LAWSON BENNETT LUCIANO KALEN WARD 44 44TH">
+          <div class="ward-tag">Ward 44</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name"><a href="https://www.bennettfor44.com/" target="_blank">Lawson, Bennett</a></h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Bennett Lawson">
+              <div class="photo-col"><img src="https://www.44thward.org/wp-content/uploads/2023/05/ECS-Bennett-8-11-22-078-683x1024.jpg" alt="Official portrait of Bennett Lawson" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://i.ibb.co/Lz7kF9pC/bennett.png" alt="Candid field snapshot of Bennett Lawson" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name"><a href="https://www.kalenfor44.com/" target="_blank">Luciano, Kalen</a></h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Active Run<br>
+              <strong>CLASS:</strong> Challenger
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Kalen Luciano">
+              <div class="photo-col"><img src="https://i.ibb.co/qYkr7sYr/kalen.png" alt="Official portrait of Kalen Luciano" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Kalen Luciano" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
           </div>
         </article>
 
         <!-- 43rd ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 43 43RD">
-          <span class="ward-tag">Ward 43</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 43">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="KNUDSEN TIMMY WARD 43 43RD">
+          <div class="ward-tag">Ward 43</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Knudsen, Timmy</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Timmy Knudsen">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Timmy Knudsen" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Timmy Knudsen" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 42nd ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 42 42ND">
-          <span class="ward-tag">Ward 42</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 42">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="REILLY BRENDAN WARD 42 42ND">
+          <div class="ward-tag">Ward 42</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Reilly, Brendan</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Brendan Reilly">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Brendan Reilly" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Brendan Reilly" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 41st ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 41 41ST">
-          <span class="ward-tag">Ward 41</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 41">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="NAPOLITANO ANTHONY WARD 41 41ST">
+          <div class="ward-tag">Ward 41</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Napolitano, Anthony</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Anthony Napolitano">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Anthony Napolitano" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Anthony Napolitano" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 40th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 40 40TH">
-          <span class="ward-tag">Ward 40</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 40">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="VASQUEZ ANDRE WARD 40 40TH">
+          <div class="ward-tag">Ward 40</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Vasquez, Andre</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Andre Vasquez">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Andre Vasquez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Andre Vasquez" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 39th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 39 39TH">
-          <span class="ward-tag">Ward 39</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 39">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="NUGENT SAMANTHA WARD 39 39TH">
+          <div class="ward-tag">Ward 39</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Nugent, Samantha</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Samantha Nugent">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Samantha Nugent" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Samantha Nugent" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 38th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 38 38TH">
-          <span class="ward-tag">Ward 38</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 38">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="SPOSATO NICHOLAS WARD 38 38TH">
+          <div class="ward-tag">Ward 38</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Sposato, Nicholas</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Nicholas Sposato">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Nicholas Sposato" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Nicholas Sposato" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 37th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 37 37TH">
-          <span class="ward-tag">Ward 37</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 37">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="MITTS EMMA WARD 37 37TH">
+          <div class="ward-tag">Ward 37</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Mitts, Emma</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Emma Mitts">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Emma Mitts" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Emma Mitts" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 36th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 36 36TH">
-          <span class="ward-tag">Ward 36</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 36">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="VILLEGAS GILBERT WARD 36 36TH">
+          <div class="ward-tag">Ward 36</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Villegas, Gilbert</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Gilbert Villegas">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Gilbert Villegas" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Gilbert Villegas" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 35th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 35 35TH">
-          <span class="ward-tag">Ward 35</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 35">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="RAMIREZ-ROSA CARLOS WARD 35 35TH">
+          <div class="ward-tag">Ward 35</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Ramirez-Rosa, Carlos</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Carlos Ramirez-Rosa">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Carlos Ramirez-Rosa" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Carlos Ramirez-Rosa" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 34th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 34 34TH">
-          <span class="ward-tag">Ward 34</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 34">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="CONWAY BILL WARD 34 34TH">
+          <div class="ward-tag">Ward 34</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Conway, Bill</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Bill Conway">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Bill Conway" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Bill Conway" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 33rd ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 33 33RD">
-          <span class="ward-tag">Ward 33</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 33">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="RODRIGUEZ-SANCHEZ ROSSANA WARD 33 33RD">
+          <div class="ward-tag">Ward 33</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Rodriguez-Sanchez, Rossana</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Rossana Rodriguez-Sanchez">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Rossana Rodriguez-Sanchez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Rossana Rodriguez-Sanchez" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 32nd ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 32 32ND">
-          <span class="ward-tag">Ward 32</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 32">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="WAGUESPACK SCOTT GILSENAN PATRICK WARD 32 32ND">
+          <div class="ward-tag">Ward 32</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Waguespack, Scott</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Scott Waguespack">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Scott Waguespack" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Scott Waguespack" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name"><a href="https://www.patrickfor32.com/" target="_blank">Gilsenan, Patrick</a></h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Active Run<br>
+              <strong>CLASS:</strong> Challenger
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Patrick Gilsenan">
+              <div class="photo-col"><img src="https://i.ibb.co/k2SSN2KY/Patrick-gilsenan.png" alt="Official portrait of Patrick Gilsenan" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Patrick Gilsenan" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
           </div>
         </article>
 
         <!-- 31st ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 31 31ST">
-          <span class="ward-tag">Ward 31</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 31">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="CARDONA JR FELIX WARD 31 31ST">
+          <div class="ward-tag">Ward 31</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Cardona Jr., Felix</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Felix Cardona Jr.">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Felix Cardona Jr." loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Felix Cardona Jr." loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 30th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 30 30TH">
-          <span class="ward-tag">Ward 30</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 30">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="CRUZ RUTH WARD 30 30TH">
+          <div class="ward-tag">Ward 30</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Cruz, Ruth</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Ruth Cruz">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Ruth Cruz" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Ruth Cruz" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 29th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 29 29TH">
-          <span class="ward-tag">Ward 29</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 29">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="TALIAFERRO CHRIS WARD 29 29TH">
+          <div class="ward-tag">Ward 29</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Taliaferro, Chris</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Chris Taliaferro">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Chris Taliaferro" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Chris Taliaferro" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 28th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 28 28TH">
-          <span class="ward-tag">Ward 28</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 28">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="ERVIN JASON WARD 28 28TH">
+          <div class="ward-tag">Ward 28</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Ervin, Jason</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Jason Ervin">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Jason Ervin" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Jason Ervin" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 27th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 27 27TH">
-          <span class="ward-tag">Ward 27</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 27">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="BURNETT JR WALTER WARD 27 27TH">
+          <div class="ward-tag">Ward 27</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Burnett Jr., Walter</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Walter Burnett Jr.">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Walter Burnett Jr." loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Walter Burnett Jr." loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 26th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 26 26TH">
-          <span class="ward-tag">Ward 26</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 26">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="FUENTES JESSIE WARD 26 26TH">
+          <div class="ward-tag">Ward 26</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Fuentes, Jessie</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Jessie Fuentes">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Jessie Fuentes" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Jessie Fuentes" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 25th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 25 25TH">
-          <span class="ward-tag">Ward 25</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 25">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="SIGCHO-LOPEZ BYRON WARD 25 25TH">
+          <div class="ward-tag">Ward 25</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Sigcho-Lopez, Byron</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Byron Sigcho-Lopez">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Byron Sigcho-Lopez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Byron Sigcho-Lopez" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 24th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 24 24TH">
-          <span class="ward-tag">Ward 24</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 24">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="SCOTT MONIQUE WARD 24 24TH">
+          <div class="ward-tag">Ward 24</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Scott, Monique</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Monique Scott">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Monique Scott" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Monique Scott" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 23rd ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 23 23RD">
-          <span class="ward-tag">Ward 23</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 23">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="TABARES SILVANA WARD 23 23RD">
+          <div class="ward-tag">Ward 23</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Tabares, Silvana</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Silvana Tabares">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Silvana Tabares" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Silvana Tabares" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 22nd ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 22 22ND">
-          <span class="ward-tag">Ward 22</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 22">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="RODRIGUEZ MICHAEL WARD 22 22ND">
+          <div class="ward-tag">Ward 22</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Rodriguez, Michael</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Michael Rodriguez">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Michael Rodriguez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Michael Rodriguez" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 21st ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 21 21ST">
-          <span class="ward-tag">Ward 21</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 21">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="MOSLEY RONNIE WARD 21 21ST">
+          <div class="ward-tag">Ward 21</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Mosley, Ronnie</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Ronnie Mosley">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Ronnie Mosley" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Ronnie Mosley" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 20th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 20 20TH">
-          <span class="ward-tag">Ward 20</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 20">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="TAYLOR JEANETTE WARD 20 20TH">
+          <div class="ward-tag">Ward 20</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Taylor, Jeanette</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Jeanette Taylor">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Jeanette Taylor" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Jeanette Taylor" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 19th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 19 19TH">
-          <span class="ward-tag">Ward 19</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 19">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="O'SHEA MATTHEW WARD 19 19TH">
+          <div class="ward-tag">Ward 19</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">O'Shea, Matthew</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Matthew O'Shea">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Matthew O'Shea" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Matthew O'Shea" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 18th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 18 18TH">
-          <span class="ward-tag">Ward 18</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 18">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="CURTIS DERRICK WARD 18 18TH">
+          <div class="ward-tag">Ward 18</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Curtis, Derrick</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Derrick Curtis">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Derrick Curtis" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Derrick Curtis" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 17th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 17 17TH">
-          <span class="ward-tag">Ward 17</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 17">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="MOORE DAVID WARD 17 17TH">
+          <div class="ward-tag">Ward 17</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Moore, David</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate David Moore">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of David Moore" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of David Moore" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 16th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 16 16TH">
-          <span class="ward-tag">Ward 16</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 16">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="COLEMAN STEPHANIE WARD 16 16TH">
+          <div class="ward-tag">Ward 16</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Coleman, Stephanie</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Stephanie Coleman">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Stephanie Coleman" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Stephanie Coleman" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 15th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 15 15TH">
-          <span class="ward-tag">Ward 15</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 15">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="LOPEZ RAYMOND WARD 15 15TH">
+          <div class="ward-tag">Ward 15</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Lopez, Raymond</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Raymond Lopez">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Raymond Lopez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Raymond Lopez" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 14th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 14 14TH">
-          <span class="ward-tag">Ward 14</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 14">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="GUTIERREZ JEYLU WARD 14 14TH">
+          <div class="ward-tag">Ward 14</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Gutiérrez, Jeylú</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Jeylú Gutiérrez">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Jeylú Gutiérrez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Jeylú Gutiérrez" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 13th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 13 13TH">
-          <span class="ward-tag">Ward 13</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 13">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="QUINN MARTY WARD 13 13TH">
+          <div class="ward-tag">Ward 13</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Quinn, Marty</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Marty Quinn">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Marty Quinn" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Marty Quinn" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 12th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 12 12TH">
-          <span class="ward-tag">Ward 12</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 12">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="RAMIREZ JULIA WARD 12 12TH">
+          <div class="ward-tag">Ward 12</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Ramirez, Julia</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Julia Ramirez">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Julia Ramirez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Julia Ramirez" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 11th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 11 11TH">
-          <span class="ward-tag">Ward 11</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 11">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="LEE NICOLE WARD 11 11TH">
+          <div class="ward-tag">Ward 11</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Lee, Nicole</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Nicole Lee">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Nicole Lee" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Nicole Lee" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 10th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 10 10TH">
-          <span class="ward-tag">Ward 10</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 10">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="CHICO PETER WARD 10 10TH">
+          <div class="ward-tag">Ward 10</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Chico, Peter</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Peter Chico">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Peter Chico" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Peter Chico" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 9th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 9 9TH">
-          <span class="ward-tag">Ward 9</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 9">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="BEALE ANTHONY WARD 9 9TH">
+          <div class="ward-tag">Ward 9</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Beale, Anthony</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Anthony Beale">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Anthony Beale" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Anthony Beale" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 8th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 8 8TH">
-          <span class="ward-tag">Ward 8</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 8">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="HARRIS MICHELLE WARD 8 8TH">
+          <div class="ward-tag">Ward 8</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Harris, Michelle</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Michelle Harris">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Michelle Harris" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Michelle Harris" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 7th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 7 7TH">
-          <span class="ward-tag">Ward 7</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 7">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="MITCHELL GREGORY WARD 7 7TH">
+          <div class="ward-tag">Ward 7</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Mitchell, Gregory</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Gregory Mitchell">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Gregory Mitchell" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Gregory Mitchell" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 6th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 6 6TH">
-          <span class="ward-tag">Ward 6</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 6">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="HALL WILLIAM WARD 6 6TH">
+          <div class="ward-tag">Ward 6</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Hall, William</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate William Hall">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of William Hall" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of William Hall" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 5th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 5 5TH">
-          <span class="ward-tag">Ward 5</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 5">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="YANCY DESMON WARD 5 5TH">
+          <div class="ward-tag">Ward 5</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Yancy, Desmon</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Desmon Yancy">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Desmon Yancy" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Desmon Yancy" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 4th ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 4 4TH">
-          <span class="ward-tag">Ward 4</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 4">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="ROBINSON LAMONT WARD 4 4TH">
+          <div class="ward-tag">Ward 4</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Robinson, Lamont</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Lamont Robinson">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Lamont Robinson" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Lamont Robinson" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 3rd ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 3 3RD">
-          <span class="ward-tag">Ward 3</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 3">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="DOWELL PAT WARD 3 3RD">
+          <div class="ward-tag">Ward 3</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Dowell, Pat</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Pat Dowell">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Pat Dowell" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Pat Dowell" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 2nd ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 2 2ND">
-          <span class="ward-tag">Ward 2</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 2">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="HOPKINS BRIAN WARD 2 2ND">
+          <div class="ward-tag">Ward 2</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">Hopkins, Brian</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Brian Hopkins">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Brian Hopkins" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Brian Hopkins" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
         <!-- 1st ward -->
-        <article class="candidate-article" data-search="PENDING DISCLOSURE WARD 1 1ST">
-          <span class="ward-tag">Ward 1</span>
-          <h3 class="candidate-name">Pending Disclosure</h3>
-          <p class="candidate-meta">
-            <strong>STATUS:</strong> Unverified / File Pending<br>
-            <strong>CLASS:</strong> TBD<br>
-            <!-- <strong>WEBSITE:</strong> <a href="#" target="_blank" style="color:#2b282e;">Campaign Link</a> -->
-          </p>
-          <div class="photos-dual" role="group" aria-label="Photos pending for Ward 1">
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 1. Record pending.</div></div>
-            <div class="photo-col"><img src="https://via.placeholder.com/300x400/e0ddd3/1a1a1a?text=AWAITING+FILE" alt="Awaiting photo" loading="lazy"><div class="photo-caption">Fig 2. Record pending.</div></div>
+        <article class="ward-block" data-search="LA SPATA DANIEL WARD 1 1ST">
+          <div class="ward-tag">Ward 1</div>
+          <div class="candidate-slot">
+            <h3 class="candidate-name">La Spata, Daniel</h3>
+            <p class="candidate-meta">
+              <strong>STATUS:</strong> Incumbent<br>
+              <strong>CLASS:</strong> Alderman
+            </p>
+            <div class="photos-dual" role="group" aria-label="Photos of candidate Daniel La Spata">
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Daniel La Spata" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
+              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Daniel La Spata" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
+            </div>
+          </div>
+          <div class="vs-divider">~ vs ~</div>
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
           </div>
         </article>
 
@@ -1014,17 +1473,17 @@
   // The HTML is now completely static, so the JS only needs to handle the live search feature!
   document.addEventListener('DOMContentLoaded', () => {
     const searchInput = document.getElementById('wardSearch');
-    const candidateCards = document.querySelectorAll('.candidate-article');
+    const wardBlocks = document.querySelectorAll('.ward-block');
     
     searchInput.addEventListener('input', (e) => {
       const searchTerm = e.target.value.toLowerCase().trim();
       
-      candidateCards.forEach(card => {
-        const searchData = card.getAttribute('data-search').toLowerCase();
+      wardBlocks.forEach(block => {
+        const searchData = block.getAttribute('data-search').toLowerCase();
         if (searchData.includes(searchTerm)) {
-          card.style.display = 'block'; 
+          block.style.display = 'block'; 
         } else {
-          card.style.display = 'none';
+          block.style.display = 'none';
         }
       });
     });
