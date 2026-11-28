@@ -1,1496 +1,547 @@
-<!-- Import 1960s Parish Bulletin Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400&family=Special+Elite&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Cloak Room — Municipal Candidate Directory</title>
 
-<style>
-  /* Base Wrapper & Scope Isolation */
-  .campaign-wrapper {
-    background-color: transparent;
-    padding: 40px 10px;
-    box-sizing: border-box;
-  }
-  
-  .campaign-wrapper *, .campaign-wrapper *:before, .campaign-wrapper *:after {
-    box-sizing: inherit;
-  }
+  <!-- Import 1960s Parish Bulletin Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400&family=Special+Elite&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
 
-  /* The Paper Document - 60s Mimeograph Parish Bulletin Style */
-  .campaign-wrapper .bulletin-page {
-    max-width: 1000px;
-    margin: 0 auto;
-    background-color: #f2efe9;
-    padding: 40px 60px;
-    font-family: 'Special Elite', 'Courier New', monospace;
-    color: #2b282e;
-    line-height: 1.6;
-    text-align: justify;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
-    border: 1px solid #d3cec4;
-    text-shadow: 0.5px 0.5px 1px rgba(43, 40, 46, 0.15);
-  }
-
-  /* MASTHEAD & HEADER */
-  .campaign-wrapper header {
-    margin-bottom: 25px;
-    border-bottom: 4px double #2b282e;
-    padding-bottom: 20px;
-  }
-
-  .campaign-wrapper .masthead {
-    font-family: 'UnifrakturMaguntia', 'Old English Text MT', serif;
-    font-size: 4em !important;
-    text-align: center;
-    margin: 0 0 5px 0 !important;
-    font-weight: normal;
-    color: #1a181c;
-    line-height: 1.1 !important;
-  }
-
-  .campaign-wrapper .dateline {
-    display: flex;
-    justify-content: space-between;
-    text-transform: uppercase;
-    font-family: 'EB Garamond', serif;
-    font-size: 0.9em;
-    font-weight: bold;
-    padding: 8px 0;
-    margin-bottom: 10px;
-    letter-spacing: 0.5px;
-  }
-
-  .campaign-wrapper .headline {
-    font-family: 'EB Garamond', serif;
-    font-size: 2.2em !important;
-    text-align: center;
-    font-weight: 700;
-    margin: 25px 0 10px 0 !important;
-    line-height: 1.2 !important;
-    text-transform: uppercase;
-  }
-
-  .campaign-wrapper .sub-headline {
-    text-align: center;
-    font-family: 'EB Garamond', serif;
-    font-style: italic;
-    font-size: 1.25em;
-    margin-bottom: 20px !important;
-    color: #3a363f;
-  }
-
-  .campaign-wrapper .lead-paragraph::first-letter {
-    font-family: 'UnifrakturMaguntia', serif;
-    font-size: 4em;
-    float: left;
-    line-height: 0.7;
-    margin-right: 12px;
-    margin-top: 8px;
-    font-weight: normal;
-  }
-
-  /* SEARCH BAR */
-  .campaign-wrapper .search-container {
-    margin: 30px 0;
-    padding: 15px 0;
-    text-align: center;
-  }
-  
-  .campaign-wrapper .search-bar {
-    width: 80%;
-    max-width: 600px;
-    padding: 5px 10px;
-    font-family: 'Special Elite', monospace;
-    font-size: 1.1em;
-    background-color: transparent;
-    border: none;
-    border-bottom: 2px dashed #2b282e;
-    color: #2b282e;
-    outline: none;
-    text-align: center;
-    transition: border 0.3s ease;
-  }
-
-  .campaign-wrapper .search-bar:focus {
-    border-bottom: 2px solid #2b282e;
-  }
-  
-  .campaign-wrapper .search-bar::placeholder {
-    color: #6a6473;
-    opacity: 0.8;
-  }
-
-  /* BULLETIN COLUMNS & NEW WARD BLOCKS */
-  .campaign-wrapper .bulletin-columns {
-    column-count: 2;
-    column-gap: 50px;
-    column-rule: 1px solid #2b282e; 
-    margin-top: 30px;
-  }
-
-  .campaign-wrapper .ward-block {
-    break-inside: avoid;
-    margin-bottom: 35px;
-    padding-bottom: 25px;
-    border-bottom: 3px double #2b282e;
-  }
-
-  .campaign-wrapper .ward-block:last-child {
-    border-bottom: none;
-  }
-
-  .campaign-wrapper .ward-tag {
-    font-family: 'EB Garamond', serif;
-    font-size: 1.4em;
-    text-transform: uppercase;
-    font-weight: bold;
-    display: block;
-    text-align: center;
-    margin-bottom: 20px;
-    color: #2b282e;
-    border-bottom: 1px dashed #2b282e;
-    padding-bottom: 5px;
-  }
-
-  .campaign-wrapper .ward-tag::before,
-  .campaign-wrapper .ward-tag::after {
-    content: " ✠ ";
-    font-size: 0.8em;
-  }
-
-  .campaign-wrapper .candidate-slot {
-    margin-bottom: 15px;
-  }
-
-  .campaign-wrapper .candidate-name {
-    font-family: 'EB Garamond', serif;
-    font-size: 1.5em;
-    font-weight: 700;
-    text-transform: uppercase;
-    margin: 0 0 10px 0;
-    line-height: 1.1;
-  }
-  
-  /* Link Styles inside Candidate Name */
-  .campaign-wrapper .candidate-name a {
-    color: inherit;
-    text-decoration: none;
-    border-bottom: 1px dotted #2b282e;
-    transition: opacity 0.2s;
-  }
-  
-  .campaign-wrapper .candidate-name a:hover {
-    opacity: 0.7;
-  }
-
-  .campaign-wrapper .candidate-meta {
-    font-size: 0.9em;
-    margin-bottom: 15px !important; 
-    line-height: 1.5;
-  }
-
-  .campaign-wrapper .vs-divider {
-    text-align: center;
-    font-family: 'UnifrakturMaguntia', serif;
-    font-size: 1.5em;
-    margin: 20px 0;
-    color: #2b282e;
-  }
-
-  /* GATHERING SIGNATURES NOTICE */
-  .campaign-wrapper .gathering-notice {
-    border: 2px dashed #2b282e;
-    padding: 20px 15px;
-    text-align: center;
-    background-color: transparent;
-    font-family: 'Special Elite', monospace;
-    font-size: 0.95em;
-    color: #2b282e;
-    opacity: 0.85;
-  }
-
-  .campaign-wrapper .challenger-empty .candidate-name {
-    color: #4a4552;
-    font-style: italic;
-  }
-
-  /* DUAL PHOTOS */
-  .campaign-wrapper .photos-dual {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  .campaign-wrapper .photo-col {
-    width: 100%;
-  }
-
-  .campaign-wrapper .photo-col img {
-    width: 100%;
-    aspect-ratio: 4/5;
-    object-fit: cover;
-    border: 3px solid #2b282e;
-    padding: 4px;
-    background: #f2efe9;
-  }
-
-  .campaign-wrapper .photo-caption {
-    font-size: 0.85em;
-    font-family: 'EB Garamond', serif;
-    font-style: italic;
-    text-align: center;
-    margin-top: 5px;
-    color: #2b282e;
-    line-height: 1.2;
-  }
-
-  /* RESPONSIVE DESIGN */
-  @media (max-width: 850px) {
-    .campaign-wrapper .bulletin-columns {
-      column-count: 1;
-      column-rule: none;
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #dcd7ce;
     }
-    .campaign-wrapper .photos-dual {
-      flex-direction: row;
-    }
-  }
 
-  @media (max-width: 768px) {
+    /* Base Wrapper & Scope Isolation */
+    .campaign-wrapper {
+      background-color: transparent;
+      padding: 40px 10px;
+      box-sizing: border-box;
+    }
+    
+    .campaign-wrapper *, .campaign-wrapper *:before, .campaign-wrapper *:after {
+      box-sizing: inherit;
+    }
+
+    /* The Paper Document - 60s Mimeograph Parish Bulletin Style */
     .campaign-wrapper .bulletin-page {
-      padding: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+      background-color: #f2efe9;
+      padding: 40px 60px;
+      font-family: 'Special Elite', 'Courier New', monospace;
+      color: #2b282e;
+      line-height: 1.6;
+      text-align: justify;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      border: 1px solid #d3cec4;
+      text-shadow: 0.5px 0.5px 1px rgba(43, 40, 46, 0.15);
     }
+
+    /* MASTHEAD & HEADER */
+    .campaign-wrapper header {
+      margin-bottom: 25px;
+      border-bottom: 4px double #2b282e;
+      padding-bottom: 20px;
+    }
+
     .campaign-wrapper .masthead {
-      font-size: 3em !important;
+      font-family: 'UnifrakturMaguntia', 'Old English Text MT', serif;
+      font-size: 4em !important;
+      text-align: center;
+      margin: 0 0 5px 0 !important;
+      font-weight: normal;
+      color: #1a181c;
+      line-height: 1.1 !important;
     }
-    .campaign-wrapper .headline {
-      font-size: 1.8em !important;
-    }
+
     .campaign-wrapper .dateline {
-      flex-direction: column;
-      align-items: center;
-      gap: 5px;
-      border-bottom: 1px solid #2b282e;
-      padding-bottom: 15px;
+      display: flex;
+      justify-content: space-between;
+      text-transform: uppercase;
+      font-family: 'EB Garamond', serif;
+      font-size: 0.9em;
+      font-weight: bold;
+      padding: 8px 0;
+      margin-bottom: 10px;
+      letter-spacing: 0.5px;
     }
-  }
-</style>
 
-<div class="campaign-wrapper">
-  <main class="bulletin-page">
-    <header>
-      <h1 class="masthead">✠ The Cloak Room ✠</h1>
-      <div class="dateline">
-        <span>St. Adalbert Environs, Pilsen</span>
-        <span>Thursday, Sept. 10, 2026</span>
-        <span>Parish Directory</span>
-      </div>
-    </header>
+    .campaign-wrapper .headline {
+      font-family: 'EB Garamond', serif;
+      font-size: 2.2em !important;
+      text-align: center;
+      font-weight: 700;
+      margin: 25px 0 10px 0 !important;
+      line-height: 1.2 !important;
+      text-transform: uppercase;
+    }
+
+    .campaign-wrapper .sub-headline {
+      text-align: center;
+      font-family: 'EB Garamond', serif;
+      font-style: italic;
+      font-size: 1.25em;
+      margin-bottom: 20px !important;
+      color: #3a363f;
+    }
+
+    .campaign-wrapper .lead-paragraph::first-letter {
+      font-family: 'UnifrakturMaguntia', serif;
+      font-size: 4em;
+      float: left;
+      line-height: 0.7;
+      margin-right: 12px;
+      margin-top: 8px;
+      font-weight: normal;
+    }
+
+    /* SEARCH BAR */
+    .campaign-wrapper .search-container {
+      margin: 30px 0;
+      padding: 15px 0;
+      text-align: center;
+    }
     
-    <h2 class="headline">Municipal Candidate Directory</h2>
-    <p class="sub-headline">A transparent, verifiable identification record of local floor players.</p>
+    .campaign-wrapper .search-bar {
+      width: 80%;
+      max-width: 600px;
+      padding: 5px 10px;
+      font-family: 'Special Elite', monospace;
+      font-size: 1.1em;
+      background-color: transparent;
+      border: none;
+      border-bottom: 2px dashed #2b282e;
+      color: #2b282e;
+      outline: none;
+      text-align: center;
+      transition: border 0.3s ease;
+    }
 
-    <section aria-labelledby="cloak-room-heading">
-      <p class="lead-paragraph">
-        Before the endless digital noise, the Washington cloak rooms maintained a literal "Facebook"—a physical ledger so representatives could identify the players on the floor. Printed below is the municipal equivalent. Two perspectives are provided for every candidate: the polished official record, and the unfiltered reality in the field.
-      </p>
-
-      <div class="search-container">
-        <input type="text" id="wardSearch" class="search-bar" placeholder="Type name or ward number here..." aria-label="Search candidates">
-      </div>
-
-      <div class="bulletin-columns" id="directory-grid" aria-live="polite">
-
-        <!-- 50th ward -->
-        <article class="ward-block" data-search="SILVERSTEIN DEBRA WARD 50 50TH">
-          <div class="ward-tag">Ward 50</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name"><a href="https://debrafor50.com/" target="_blank">Silverstein, Debra</a></h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Debra Silverstein">
-              <div class="photo-col"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFBo9zkeJbTpdYOz5-GLOvcI8HnCDBVCBYWZNtGrzUz8oPPE6h-es_lTo&s=10" alt="Official portrait of Debra Silverstein" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Debra Silverstein" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 49th ward -->
-        <article class="ward-block" data-search="HADDEN MARIA WARD 49 49TH">
-          <div class="ward-tag">Ward 49</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name"><a href="https://www.mariafor49.org/" target="_blank">Hadden, Maria</a></h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Maria Hadden">
-              <div class="photo-col"><img src="http://assets.nationbuilder.com/thedailyline/pages/15297/attachments/original/1675634995/hadden.maria.headshot.png" alt="Official portrait of Maria Hadden" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://static.wixstatic.com/media/2f2d34_b2e2f123a3f7465f8577f343d238978d~mv2.jpg/v1/crop/x_0,y_172,w_3648,h_3881/fill/w_720,h_771,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2Y1A1029.jpg" alt="Candid field snapshot of Maria Hadden" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 48th ward -->
-        <article class="ward-block" data-search="MANAA-HOPPENWORTH LENI WARD 48 48TH">
-          <div class="ward-tag">Ward 48</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Manaa-Hoppenworth, Leni</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Leni Manaa-Hoppenworth">
-              <div class="photo-col"><img src="https://voteleni.com/assets/images/image06.jpg?v=6ad344fd" alt="Official portrait of Leni Manaa-Hoppenworth" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Leni Manaa-Hoppenworth" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 47th ward -->
-        <article class="ward-block" data-search="MARTIN MATT CORNELIUS ADAM WARD 47 47TH">
-          <div class="ward-tag">Ward 47</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Martin, Matt</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Matt Martin">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Matt Martin" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Matt Martin" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Cornelius, Adam</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Active Run<br>
-              <strong>CLASS:</strong> Auditor / CPA
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Adam Cornelius">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Adam Cornelius" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://i.imgur.com/gZSqneF.jpeg" alt="Candid field snapshot of Adam Cornelius" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-        </article>
-
-        <!-- 46th ward -->
-        <article class="ward-block" data-search="CLAY ANGELA WARD 46 46TH">
-          <div class="ward-tag">Ward 46</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Clay, Angela</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Angela Clay">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Angela Clay" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Angela Clay" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 45th ward -->
-        <article class="ward-block" data-search="GARDINER JIM WARD 45 45TH">
-          <div class="ward-tag">Ward 45</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Gardiner, Jim</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Jim Gardiner">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Jim Gardiner" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Jim Gardiner" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 44th ward -->
-        <article class="ward-block" data-search="LAWSON BENNETT LUCIANO KALEN WARD 44 44TH">
-          <div class="ward-tag">Ward 44</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name"><a href="https://www.bennettfor44.com/" target="_blank">Lawson, Bennett</a></h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Bennett Lawson">
-              <div class="photo-col"><img src="https://www.44thward.org/wp-content/uploads/2023/05/ECS-Bennett-8-11-22-078-683x1024.jpg" alt="Official portrait of Bennett Lawson" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://i.ibb.co/Lz7kF9pC/bennett.png" alt="Candid field snapshot of Bennett Lawson" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name"><a href="https://www.kalenfor44.com/" target="_blank">Luciano, Kalen</a></h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Active Run<br>
-              <strong>CLASS:</strong> Challenger
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Kalen Luciano">
-              <div class="photo-col"><img src="https://i.ibb.co/qYkr7sYr/kalen.png" alt="Official portrait of Kalen Luciano" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Kalen Luciano" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-        </article>
-
-        <!-- 43rd ward -->
-        <article class="ward-block" data-search="KNUDSEN TIMMY WARD 43 43RD">
-          <div class="ward-tag">Ward 43</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Knudsen, Timmy</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Timmy Knudsen">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Timmy Knudsen" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Timmy Knudsen" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 42nd ward -->
-        <article class="ward-block" data-search="REILLY BRENDAN WARD 42 42ND">
-          <div class="ward-tag">Ward 42</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Reilly, Brendan</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Brendan Reilly">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Brendan Reilly" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Brendan Reilly" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 41st ward -->
-        <article class="ward-block" data-search="NAPOLITANO ANTHONY WARD 41 41ST">
-          <div class="ward-tag">Ward 41</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Napolitano, Anthony</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Anthony Napolitano">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Anthony Napolitano" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Anthony Napolitano" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 40th ward -->
-        <article class="ward-block" data-search="VASQUEZ ANDRE WARD 40 40TH">
-          <div class="ward-tag">Ward 40</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Vasquez, Andre</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Andre Vasquez">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Andre Vasquez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Andre Vasquez" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 39th ward -->
-        <article class="ward-block" data-search="NUGENT SAMANTHA WARD 39 39TH">
-          <div class="ward-tag">Ward 39</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Nugent, Samantha</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Samantha Nugent">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Samantha Nugent" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Samantha Nugent" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 38th ward -->
-        <article class="ward-block" data-search="SPOSATO NICHOLAS WARD 38 38TH">
-          <div class="ward-tag">Ward 38</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Sposato, Nicholas</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Nicholas Sposato">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Nicholas Sposato" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Nicholas Sposato" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 37th ward -->
-        <article class="ward-block" data-search="MITTS EMMA WARD 37 37TH">
-          <div class="ward-tag">Ward 37</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Mitts, Emma</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Emma Mitts">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Emma Mitts" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Emma Mitts" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 36th ward -->
-        <article class="ward-block" data-search="VILLEGAS GILBERT WARD 36 36TH">
-          <div class="ward-tag">Ward 36</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Villegas, Gilbert</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Gilbert Villegas">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Gilbert Villegas" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Gilbert Villegas" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 35th ward -->
-        <article class="ward-block" data-search="RAMIREZ-ROSA CARLOS WARD 35 35TH">
-          <div class="ward-tag">Ward 35</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Ramirez-Rosa, Carlos</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Carlos Ramirez-Rosa">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Carlos Ramirez-Rosa" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Carlos Ramirez-Rosa" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 34th ward -->
-        <article class="ward-block" data-search="CONWAY BILL WARD 34 34TH">
-          <div class="ward-tag">Ward 34</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Conway, Bill</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Bill Conway">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Bill Conway" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Bill Conway" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 33rd ward -->
-        <article class="ward-block" data-search="RODRIGUEZ-SANCHEZ ROSSANA WARD 33 33RD">
-          <div class="ward-tag">Ward 33</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Rodriguez-Sanchez, Rossana</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Rossana Rodriguez-Sanchez">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Rossana Rodriguez-Sanchez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Rossana Rodriguez-Sanchez" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 32nd ward -->
-        <article class="ward-block" data-search="WAGUESPACK SCOTT GILSENAN PATRICK WARD 32 32ND">
-          <div class="ward-tag">Ward 32</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Waguespack, Scott</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Scott Waguespack">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Scott Waguespack" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Scott Waguespack" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name"><a href="https://www.patrickfor32.com/" target="_blank">Gilsenan, Patrick</a></h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Active Run<br>
-              <strong>CLASS:</strong> Challenger
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Patrick Gilsenan">
-              <div class="photo-col"><img src="https://i.ibb.co/k2SSN2KY/Patrick-gilsenan.png" alt="Official portrait of Patrick Gilsenan" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Patrick Gilsenan" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-        </article>
-
-        <!-- 31st ward -->
-        <article class="ward-block" data-search="CARDONA JR FELIX WARD 31 31ST">
-          <div class="ward-tag">Ward 31</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Cardona Jr., Felix</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Felix Cardona Jr.">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Felix Cardona Jr." loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Felix Cardona Jr." loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 30th ward -->
-        <article class="ward-block" data-search="CRUZ RUTH WARD 30 30TH">
-          <div class="ward-tag">Ward 30</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Cruz, Ruth</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Ruth Cruz">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Ruth Cruz" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Ruth Cruz" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 29th ward -->
-        <article class="ward-block" data-search="TALIAFERRO CHRIS WARD 29 29TH">
-          <div class="ward-tag">Ward 29</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Taliaferro, Chris</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Chris Taliaferro">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Chris Taliaferro" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Chris Taliaferro" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 28th ward -->
-        <article class="ward-block" data-search="ERVIN JASON WARD 28 28TH">
-          <div class="ward-tag">Ward 28</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Ervin, Jason</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Jason Ervin">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Jason Ervin" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Jason Ervin" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 27th ward -->
-        <article class="ward-block" data-search="BURNETT JR WALTER WARD 27 27TH">
-          <div class="ward-tag">Ward 27</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Burnett Jr., Walter</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Walter Burnett Jr.">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Walter Burnett Jr." loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Walter Burnett Jr." loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 26th ward -->
-        <article class="ward-block" data-search="FUENTES JESSIE WARD 26 26TH">
-          <div class="ward-tag">Ward 26</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Fuentes, Jessie</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Jessie Fuentes">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Jessie Fuentes" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Jessie Fuentes" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 25th ward -->
-        <article class="ward-block" data-search="SIGCHO-LOPEZ BYRON WARD 25 25TH">
-          <div class="ward-tag">Ward 25</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name"><a href="https://25thward.org/meet-the-alderman/" target="_blank">Sigcho-Lopez, Byron</a></h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Byron Sigcho-Lopez">
-              <div class="photo-col"><img src="https://www.cookcountydems.com/wp-content/uploads/2020/08/slopez.jpg" alt="Official portrait of Byron Sigcho-Lopez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Byron Sigcho-Lopez" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 24th ward -->
-        <article class="ward-block" data-search="SCOTT MONIQUE WARD 24 24TH">
-          <div class="ward-tag">Ward 24</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Scott, Monique</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Monique Scott">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Monique Scott" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Monique Scott" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 23rd ward -->
-        <article class="ward-block" data-search="TABARES SILVANA WARD 23 23RD">
-          <div class="ward-tag">Ward 23</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Tabares, Silvana</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Silvana Tabares">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Silvana Tabares" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Silvana Tabares" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 22nd ward -->
-        <article class="ward-block" data-search="RODRIGUEZ MICHAEL WARD 22 22ND">
-          <div class="ward-tag">Ward 22</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Rodriguez, Michael</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Michael Rodriguez">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Michael Rodriguez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Michael Rodriguez" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 21st ward -->
-        <article class="ward-block" data-search="MOSLEY RONNIE WARD 21 21ST">
-          <div class="ward-tag">Ward 21</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Mosley, Ronnie</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Ronnie Mosley">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Ronnie Mosley" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Ronnie Mosley" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 20th ward -->
-        <article class="ward-block" data-search="TAYLOR JEANETTE WARD 20 20TH">
-          <div class="ward-tag">Ward 20</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Taylor, Jeanette</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Jeanette Taylor">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Jeanette Taylor" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Jeanette Taylor" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 19th ward -->
-        <article class="ward-block" data-search="O'SHEA MATTHEW WARD 19 19TH">
-          <div class="ward-tag">Ward 19</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">O'Shea, Matthew</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Matthew O'Shea">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Matthew O'Shea" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Matthew O'Shea" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 18th ward -->
-        <article class="ward-block" data-search="CURTIS DERRICK WARD 18 18TH">
-          <div class="ward-tag">Ward 18</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Curtis, Derrick</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Derrick Curtis">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Derrick Curtis" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Derrick Curtis" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 17th ward -->
-        <article class="ward-block" data-search="MOORE DAVID WARD 17 17TH">
-          <div class="ward-tag">Ward 17</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Moore, David</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate David Moore">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of David Moore" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of David Moore" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 16th ward -->
-        <article class="ward-block" data-search="COLEMAN STEPHANIE WARD 16 16TH">
-          <div class="ward-tag">Ward 16</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Coleman, Stephanie</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Stephanie Coleman">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Stephanie Coleman" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Stephanie Coleman" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 15th ward -->
-        <article class="ward-block" data-search="LOPEZ RAYMOND WARD 15 15TH">
-          <div class="ward-tag">Ward 15</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Lopez, Raymond</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Raymond Lopez">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Raymond Lopez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Raymond Lopez" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 14th ward -->
-        <article class="ward-block" data-search="GUTIERREZ JEYLU WARD 14 14TH">
-          <div class="ward-tag">Ward 14</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Gutiérrez, Jeylú</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Jeylú Gutiérrez">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Jeylú Gutiérrez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Jeylú Gutiérrez" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 13th ward -->
-        <article class="ward-block" data-search="QUINN MARTY WARD 13 13TH">
-          <div class="ward-tag">Ward 13</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Quinn, Marty</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Marty Quinn">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Marty Quinn" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Marty Quinn" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 12th ward -->
-        <article class="ward-block" data-search="RAMIREZ JULIA WARD 12 12TH">
-          <div class="ward-tag">Ward 12</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Ramirez, Julia</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Julia Ramirez">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Julia Ramirez" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Julia Ramirez" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 11th ward -->
-        <article class="ward-block" data-search="LEE NICOLE WARD 11 11TH">
-          <div class="ward-tag">Ward 11</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Lee, Nicole</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Nicole Lee">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Nicole Lee" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Nicole Lee" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 10th ward -->
-        <article class="ward-block" data-search="CHICO PETER WARD 10 10TH">
-          <div class="ward-tag">Ward 10</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Chico, Peter</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Peter Chico">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Peter Chico" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Peter Chico" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 9th ward -->
-        <article class="ward-block" data-search="BEALE ANTHONY WARD 9 9TH">
-          <div class="ward-tag">Ward 9</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Beale, Anthony</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Anthony Beale">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Anthony Beale" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Anthony Beale" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 8th ward -->
-        <article class="ward-block" data-search="HARRIS MICHELLE WARD 8 8TH">
-          <div class="ward-tag">Ward 8</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Harris, Michelle</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Michelle Harris">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Michelle Harris" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Michelle Harris" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 7th ward -->
-        <article class="ward-block" data-search="MITCHELL GREGORY WARD 7 7TH">
-          <div class="ward-tag">Ward 7</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Mitchell, Gregory</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Gregory Mitchell">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Gregory Mitchell" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Gregory Mitchell" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 6th ward -->
-        <article class="ward-block" data-search="HALL WILLIAM WARD 6 6TH">
-          <div class="ward-tag">Ward 6</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Hall, William</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate William Hall">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of William Hall" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of William Hall" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 5th ward -->
-        <article class="ward-block" data-search="YANCY DESMON WARD 5 5TH">
-          <div class="ward-tag">Ward 5</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Yancy, Desmon</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Desmon Yancy">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Desmon Yancy" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Desmon Yancy" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 4th ward -->
-        <article class="ward-block" data-search="ROBINSON LAMONT WARD 4 4TH">
-          <div class="ward-tag">Ward 4</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Robinson, Lamont</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Lamont Robinson">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Lamont Robinson" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Lamont Robinson" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 3rd ward -->
-        <article class="ward-block" data-search="DOWELL PAT WARD 3 3RD">
-          <div class="ward-tag">Ward 3</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name">Dowell, Pat</h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Pat Dowell">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Pat Dowell" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Pat Dowell" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-        <!-- 2nd ward -->
-        <article class="ward-block" data-search="HOPKINS BRIAN OMONIYI-SHOYOOLA RICHARD WARD 2 2ND">
-          <div class="ward-tag">Ward 2</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name"><a href="https://www.hopkinsforchicago.com/" target="_blank">Hopkins, Brian</a></h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Brian Hopkins">
-              <div class="photo-col"><img src="https://assets.nationbuilder.com/thedailyline/pages/15490/attachments/original/1675634110/hopkins.brian.headshot.png?1675634110" alt="Official portrait of Brian Hopkins" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://m.media-amazon.com/images/M/MV5BY2MzYzQyY2UtZmM5NS00N2JjLTgzNzItMjIxNjI1MjEzM2I5XkEyXkFqcGc@._V1_.jpg" alt="Candid field snapshot of Brian Hopkins" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name"><a href="https://www.richard4ward2.com/" target="_blank">Omoniyi-Shoyoola, Richard</a></h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Active Run<br>
-              <strong>CLASS:</strong> Challenger
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Richard Omoniyi-Shoyoola">
-              <div class="photo-col"><img src="https://i.postimg.cc/4d2Q2YkG/richard.png" alt="Official portrait of Richard Omoniyi-Shoyoola" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION" alt="Candid field snapshot of Richard Omoniyi-Shoyoola" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-        </article>
-
-        <!-- 1st ward -->
-        <article class="ward-block" data-search="LA SPATA DANIEL WARD 1 1ST">
-          <div class="ward-tag">Ward 1</div>
-          <div class="candidate-slot">
-            <h3 class="candidate-name"><a href="https://www.daniellaspata.com/" target="_blank">La Spata, Daniel</a></h3>
-            <p class="candidate-meta">
-              <strong>STATUS:</strong> Incumbent<br>
-              <strong>CLASS:</strong> Alderman
-            </p>
-            <div class="photos-dual" role="group" aria-label="Photos of candidate Daniel La Spata">
-              <div class="photo-col"><img src="https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT" alt="Official portrait of Daniel La Spata" loading="lazy"><div class="photo-caption">Fig 1. Official campaign portrait.</div></div>
-              <div class="photo-col"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Daniel_LaSpata_at_Cumulative_Impacts_Ordinance_Rally_Cropped.jpg/250px-Daniel_LaSpata_at_Cumulative_Impacts_Ordinance_Rally_Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="Candid field snapshot of Daniel La Spata" loading="lazy"><div class="photo-caption">Fig 2. Unfiltered field documentation.</div></div>
-            </div>
-          </div>
-          <div class="vs-divider">~ vs ~</div>
-          <div class="candidate-slot challenger-empty">
-            <h3 class="candidate-name">Challenger: TBD</h3>
-            <div class="gathering-notice">
-              [ Currently gathering signatures due to old Mayor Daley rules ]
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </section>
-  </main>
-</div>
-
-<script>
-  // The HTML is now completely static, so the JS only needs to handle the live search feature!
-  document.addEventListener('DOMContentLoaded', () => {
-    const searchInput = document.getElementById('wardSearch');
-    const wardBlocks = document.querySelectorAll('.ward-block');
+    .campaign-wrapper .search-bar:focus {
+      border-bottom: 2px solid #2b282e;
+    }
     
-    searchInput.addEventListener('input', (e) => {
-      const searchTerm = e.target.value.toLowerCase().trim();
+    .campaign-wrapper .search-bar::placeholder {
+      color: #6a6473;
+      opacity: 0.8;
+    }
+
+    /* BULLETIN COLUMNS & WARD BLOCKS */
+    .campaign-wrapper .bulletin-columns {
+      column-count: 2;
+      column-gap: 50px;
+      column-rule: 1px solid #2b282e; 
+      margin-top: 30px;
+    }
+
+    .campaign-wrapper .ward-block {
+      break-inside: avoid;
+      margin-bottom: 35px;
+      padding-bottom: 25px;
+      border-bottom: 3px double #2b282e;
+    }
+
+    .campaign-wrapper .ward-block:last-child {
+      border-bottom: none;
+    }
+
+    .campaign-wrapper .ward-tag {
+      font-family: 'EB Garamond', serif;
+      font-size: 1.4em;
+      text-transform: uppercase;
+      font-weight: bold;
+      display: block;
+      text-align: center;
+      margin-bottom: 20px;
+      color: #2b282e;
+      border-bottom: 1px dashed #2b282e;
+      padding-bottom: 5px;
+    }
+
+    .campaign-wrapper .ward-tag::before,
+    .campaign-wrapper .ward-tag::after {
+      content: " ✠ ";
+      font-size: 0.8em;
+    }
+
+    .campaign-wrapper .candidate-slot {
+      margin-bottom: 15px;
+    }
+
+    .campaign-wrapper .candidate-name {
+      font-family: 'EB Garamond', serif;
+      font-size: 1.5em;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin: 0 0 10px 0;
+      line-height: 1.1;
+    }
+    
+    .campaign-wrapper .candidate-name a {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px dotted #2b282e;
+      transition: opacity 0.2s;
+    }
+    
+    .campaign-wrapper .candidate-name a:hover {
+      opacity: 0.7;
+    }
+
+    .campaign-wrapper .candidate-meta {
+      font-size: 0.9em;
+      margin-bottom: 15px !important; 
+      line-height: 1.5;
+    }
+
+    .campaign-wrapper .vs-divider {
+      text-align: center;
+      font-family: 'UnifrakturMaguntia', serif;
+      font-size: 1.5em;
+      margin: 20px 0;
+      color: #2b282e;
+    }
+
+    /* GATHERING SIGNATURES NOTICE */
+    .campaign-wrapper .gathering-notice {
+      border: 2px dashed #2b282e;
+      padding: 20px 15px;
+      text-align: center;
+      background-color: transparent;
+      font-family: 'Special Elite', monospace;
+      font-size: 0.95em;
+      color: #2b282e;
+      opacity: 0.85;
+    }
+
+    .campaign-wrapper .challenger-empty .candidate-name {
+      color: #4a4552;
+      font-style: italic;
+    }
+
+    /* DUAL PHOTOS */
+    .campaign-wrapper .photos-dual {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .campaign-wrapper .photo-col {
+      width: 100%;
+    }
+
+    .campaign-wrapper .photo-col img {
+      width: 100%;
+      aspect-ratio: 4/5;
+      object-fit: cover;
+      border: 3px solid #2b282e;
+      padding: 4px;
+      background: #f2efe9;
+    }
+
+    .campaign-wrapper .photo-caption {
+      font-size: 0.85em;
+      font-family: 'EB Garamond', serif;
+      font-style: italic;
+      text-align: center;
+      margin-top: 5px;
+      color: #2b282e;
+      line-height: 1.2;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 850px) {
+      .campaign-wrapper .bulletin-columns {
+        column-count: 1;
+        column-rule: none;
+      }
+      .campaign-wrapper .photos-dual {
+        flex-direction: row;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .campaign-wrapper .bulletin-page {
+        padding: 20px;
+      }
+      .campaign-wrapper .masthead {
+        font-size: 3em !important;
+      }
+      .campaign-wrapper .headline {
+        font-size: 1.8em !important;
+      }
+      .campaign-wrapper .dateline {
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+        border-bottom: 1px solid #2b282e;
+        padding-bottom: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="campaign-wrapper">
+    <main class="bulletin-page">
+      <header>
+        <h1 class="masthead">✠ The Cloak Room ✠</h1>
+        <div class="dateline">
+          <span>St. Adalbert Environs, Pilsen</span>
+          <span>Thursday, Sept. 10, 2026</span>
+          <span>Parish Directory</span>
+        </div>
+      </header>
       
-      wardBlocks.forEach(block => {
-        const searchData = block.getAttribute('data-search').toLowerCase();
-        if (searchData.includes(searchTerm)) {
-          block.style.display = 'block'; 
-        } else {
-          block.style.display = 'none';
+      <h2 class="headline" id="cloak-room-heading">Municipal Candidate Directory</h2>
+      <p class="sub-headline">A transparent, verifiable identification record of local floor players.</p>
+
+      <section aria-labelledby="cloak-room-heading">
+        <p class="lead-paragraph">
+          Before the endless digital noise, the Washington cloak rooms maintained a literal "Facebook"—a physical ledger so representatives could identify the players on the floor. Printed below is the municipal equivalent. Two perspectives are provided for every candidate: the polished official record, and the unfiltered reality in the field.
+        </p>
+
+        <div class="search-container">
+          <input type="text" id="wardSearch" class="search-bar" placeholder="Type name or ward number here..." aria-label="Search candidates">
+        </div>
+
+        <div class="bulletin-columns" id="directory-grid" aria-live="polite"></div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const PLACEHOLDER_OFFICIAL = "https://via.placeholder.com/300x400/eeeeee/111111?text=OFFICIAL+PORTRAIT";
+    const PLACEHOLDER_FIELD = "https://via.placeholder.com/300x400/dddddd/111111?text=FIELD+DOCUMENTATION";
+
+    const WARDS_DATA = [
+      {
+        ward: 50,
+        incumbent: {
+          name: "Silverstein, Debra",
+          url: "https://debrafor50.com/",
+          status: "Incumbent",
+          role: "Alderman",
+          officialImg: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFBo9zkeJbTpdYOz5-GLOvcI8HnCDBVCBYWZNtGrzUz8oPPE6h-es_lTo&s=10",
+          fieldImg: ""
+        },
+        challenger: null
+      },
+      {
+        ward: 49,
+        incumbent: {
+          name: "Hadden, Maria",
+          url: "https://www.mariafor49.org/",
+          status: "Incumbent",
+          role: "Alderman",
+          officialImg: "http://assets.nationbuilder.com/thedailyline/pages/15297/attachments/original/1675634995/hadden.maria.headshot.png",
+          fieldImg: "https://static.wixstatic.com/media/2f2d34_b2e2f123a3f7465f8577f343d238978d~mv2.jpg/v1/crop/x_0,y_172,w_3648,h_3881/fill/w_720,h_771,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2Y1A1029.jpg"
+        },
+        challenger: null
+      },
+      {
+        ward: 48,
+        incumbent: {
+          name: "Manaa-Hoppenworth, Leni",
+          url: "https://voteleni.com/",
+          status: "Incumbent",
+          role: "Alderman",
+          officialImg: "https://voteleni.com/assets/images/image06.jpg?v=6ad344fd",
+          fieldImg: ""
+        },
+        challenger: null
+      },
+      {
+        ward: 47,
+        incumbent: {
+          name: "Martin, Matt",
+          url: "https://www.matt47.com/",
+          status: "Incumbent",
+          role: "Alderman",
+          officialImg: "https://images.squarespace-cdn.com/content/v1/5cc380feab1a626e95e25356/1557601292010-AND4VGKIIJVWAPZURLHS/martin-matt-2019-017.jpg",
+          fieldImg: ""
+        },
+        challenger: {
+          name: "Cornelius, Adam",
+          url: "https://adam47.com/",
+          status: "Active Run",
+          role: "Auditor / CPA",
+          officialImg: "",
+          fieldImg: "https://i.imgur.com/gZSqneF.jpeg"
         }
+      },
+      {
+        ward: 46,
+        incumbent: {
+          name: "Clay, Angela",
+          url: "https://clayfor46.com/",
+          status: "Incumbent",
+          role: "Alderman",
+          officialImg: "https://images.squarespace-cdn.com/content/v1/64556770adb2055d7e262065/ae1f890e-d8c7-4cd7-9c34-76129b1659cd/Ward-46-Clay-Angela-Chicago-Alderman-2023-021+%281%29.jpg",
+          fieldImg: ""
+        },
+        challenger: null
+      },
+      {
+        ward: 45,
+        incumbent: {
+          name: "Gardiner, Jim",
+          url: "https://www.aldermangardiner.com/",
+          status: "Incumbent",
+          role: "Alderman",
+          officialImg: "https://files.illinoispolicy.org/wp-content/uploads/2016/04/337286279_1178047689740009_8214009063345232402_n.jpg",
+          fieldImg: ""
+        },
+        challenger: null
+      },
+      {
+        ward: 44,
+        incumbent: {
+          name: "Lawson, Bennett",
+          url: "https://www.bennettfor44.com/",
+          status: "Incumbent",
+          role: "Alderman",
+          officialImg: "https://www.44thward.org/wp-content/uploads/2023/05/ECS-Bennett-8-11-22-078-683x1024.jpg",
+          fieldImg: "https://i.ibb.co/Lz7kF9pC/bennett.png"
+        },
+        challenger: {
+          name: "Luciano, Kalen",
+          url: "https://www.kalenfor44.com/",
+          status: "Active Run",
+          role: "Challenger",
+          officialImg: "https://i.ibb.co/qYkr7sYr/kalen.png",
+          fieldImg: ""
+        }
+      },
+      {
+        ward: 43,
+        incumbent: {
+          name: "Knudsen, Timmy",
+          url: "https://www.knudsenfor43.com/",
+          status: "Incumbent",
+          role: "Alderman",
+          officialImg: "https://upload.wikimedia.org/wikipedia/commons/c/cf/Timmy_Knudsen_at_May_2023_Chicago_City_Council_Meeting.jpg",
+          fieldImg: ""
+        },
+        challenger: null
+      },
+      {
+        ward: 42,
+        incumbent: { name: "Reilly, Brendan", url: "http://www.reillyforchicago.com/", status: "Incumbent", role: "Alderman", officialImg: "", fieldImg: "" },
+        challenger: null
+      },
+      {
+        ward: 41,
+        incumbent: { name: "Napolitano, Anthony", url: "https://www.chicago41.com/", status: "Incumbent", role: "Alderman", officialImg: "", fieldImg: "" },
+        challenger: null
+      },
+      {
+        ward: 40,
+        incumbent: { name: "Vasquez, Andre", url: "https://40thward.org/team/alderperson-andre-vasquez/", status: "Incumbent", role: "Alderman", officialImg: "", fieldImg: "" },
+        challenger: null
+      },
+      {
+        ward: 39,
+        incumbent: { name: "Nugent, Samantha", url: "https://www.samanthanugent39.com/", status: "Incumbent", role: "Alderman", officialImg: "", fieldImg: "" },
+        challenger: null
+      },
+      {
+        ward: 38,
+        incumbent: { name: "Sposato, Nicholas", url: "https://aldermansposato.com/", status: "Incumbent", role: "Alderman", officialImg: "", fieldImg: "" },
+        challenger: null
+      },
+      {
+        ward: 37,
+        incumbent: { name: "Mitts, Emma", url: "https://www.chicago.gov/city/en/about/wards/37/alderman_emma_mitts.html", status: "Incumbent", role: "Alderman", officialImg: "", fieldImg: "" },
+        challenger: null
+      },
+      {
+        ward: 36,
+        incumbent: { name: "Villegas, Gilbert", url: "https://gilbertforchicago.com/", status: "Incumbent", role: "Alderman", officialImg: "", fieldImg: "" },
+        challenger: null
+      },
+      {
+        ward: 35,
+        incumbent: { name: "Quezada, Anthony Joel", url: "https://www.anthonyquezada.org/", status: "Incumbent", role: "Alderman", officialImg: "", fieldImg: "" },
+        challenger: null
+      }
+    ];
+
+    function renderCandidate(candidate) {
+      if (!candidate) {
+        return `
+          <div class="candidate-slot challenger-empty">
+            <h3 class="candidate-name">Challenger: TBD</h3>
+            <div class="gathering-notice">
+              [ Currently gathering signatures due to old Mayor Daley rules ]
+            </div>
+          </div>`;
+      }
+
+      const nameMarkup = candidate.url
+        ? `<a href="${candidate.url}" target="_blank" rel="noopener noreferrer">${candidate.name}</a>`
+        : candidate.name;
+
+      const officialSrc = candidate.officialImg || PLACEHOLDER_OFFICIAL;
+      const fieldSrc = candidate.fieldImg || PLACEHOLDER_FIELD;
+
+      return `
+        <div class="candidate-slot">
+          <h3 class="candidate-name">${nameMarkup}</h3>
+          <p class="candidate-meta">
+            <strong>STATUS:</strong> ${candidate.status}<br>
+            <strong>CLASS:</strong> ${candidate.role}
+          </p>
+          <div class="photos-dual" role="group" aria-label="Photos of candidate ${candidate.name}">
+            <div class="photo-col">
+              <img src="${officialSrc}" alt="Official portrait of ${candidate.name}" loading="lazy">
+              <div class="photo-caption">Fig 1. Official campaign portrait.</div>
+            </div>
+            <div class="photo-col">
+              <img src="${fieldSrc}" alt="Candid field snapshot of ${candidate.name}" loading="lazy">
+              <div class="photo-caption">Fig 2. Unfiltered field documentation.</div>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    function renderDirectory(filterText = "") {
+      const grid = document.getElementById("directory-grid");
+      const term = filterText.trim().toUpperCase();
+
+      const filtered = WARDS_DATA.filter(entry => {
+        if (!term) return true;
+        const searchable = [
+          `WARD ${entry.ward}`,
+          `${entry.ward}`,
+          entry.incumbent?.name || "",
+          entry.challenger?.name || ""
+        ].join(" ").toUpperCase();
+        return searchable.includes(term);
       });
+
+      grid.innerHTML = filtered.map(entry => `
+        <article class="ward-block">
+          <div class="ward-tag">Ward ${entry.ward}</div>
+          ${renderCandidate(entry.incumbent)}
+          <div class="vs-divider">~ vs ~</div>
+          ${renderCandidate(entry.challenger)}
+        </article>
+      `).join("");
+    }
+
+    // Initial render & search listener
+    renderDirectory();
+    document.getElementById("wardSearch").addEventListener("input", e => {
+      renderDirectory(e.target.value);
     });
-  });
-</script>
+  </script>
+
+</body>
+</html>
